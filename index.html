@@ -1,0 +1,269 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FCG Cardpool</title>
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+    <body>
+         <h1>FCG CARD DATABASE</h1>
+        <div class="sticky-controls">
+            <button id="toggleFilters" class="toggle-btn">&#9660; Hide Filters</button>
+            <div class="controls" id="controls">
+            <input type="text" id="search" placeholder="Search name ...">
+            <select id="Set">
+                <option value="">Set</option>
+                <option value="FCG1-Cawthon Chaos">FCG1-Cawthon Chaos</option>
+                <option value="FCG2-Viral Infection">FCG2-Viral Infection</option>
+                <option value="FCG3-Twisted Tales">FCG3-Twisted Tales</option>
+                <option value="FCG4-Enter the Fazverse">FCG4-Enter the Fazverse</option>
+                <option value="FCG5-All That's Remembered">FCG5-All That's Remembered</option>
+                <option value="FCGX-Promo">FCGX-Promo</option>
+            </select>
+            <select id="Rarity">
+                <option value="">Rarity</option>
+                <option value="☆☆☆☆">☆☆☆☆ (Secret Rare)</option>
+                <option value="☆☆☆">☆☆☆ (Rare)</option>
+                <option value="☆☆">☆☆ (Uncommon)</option>
+                <option value="☆">☆ (Common)</option>
+                <option value="★">★ (Token)</option>
+            </select>
+            <select id="Power">
+                <option value="">Power</option>
+                <option value="H100">100</option>
+                <option value="90">90</option>
+                <option value="80">80</option>
+                <option value="70">70</option>
+                <option value="60">60</option>
+                <option value="50">50</option>
+                <option value="40">40</option>
+                <option value="30">30</option>
+                <option value="20">20</option>
+                <option value="10G">10</option>
+                <option value="0W">0</option>
+                <option value="-10">-10</option>
+                <option value="-90">-90</option>
+                <option value="_Null">Null</option>
+            </select>
+            <select id="Jp">
+                <option value="">JP</option>
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="X">X</option>
+            </select>
+            <input type="text" id="effect" placeholder="Search effect ...">
+            <select id="Map">
+                <option value="">Map</option>
+                <option value="Opponent">Opponents Side</option>
+                <option value="Omni">Omni</option>
+                <option value="Uber">Uber</option>
+                <option value="Right_Side">Right Side</option>
+                <option value="Left_Side">Left Side</option>
+                <option value="Front">Front</option>
+                <option value="Halls">Halls</option>
+                <option value="Right_Hall">Right Hall</option>
+                <option value="Vent">Vent</option>
+                <option value="Left_Hall">Left Hall</option>
+                <option value="OfficeLR">Office</option>
+                <option value="Right_Office">Right Office</option>
+                <option value="Left_Office">Left Office</option>
+                <option value="Off Map">Off map</option>
+            </select>
+            <select id="Map_Options">
+                <option value="Inclusive">Map: Inclusive</option>
+                <option value="Exact">Map: Exactly</option>
+                <option value="Exclusive">Map: Exclusive</option>
+            </select>
+            <select id="Design">
+                <option value="">Design</option>
+                <option value="Adult">Adult</option>
+                <option value="American">American</option>
+                <option value="Aquatic">Aquatic</option>
+                <option value="Bear">Bear</option>
+                <option value="Beaver">Beaver</option>
+                <option value="Boss">Boss</option>
+                <option value="Cat">Cat</option>
+                <option value="Chicken">Chicken</option>
+                <option value="Child">Child</option>
+                <option value="Chimera">Chimera</option>
+                <option value="Coffee">Coffee</option>
+                <option value="Coyote">Coyote</option>
+                <option value="Crow">Crow</option>
+                <option value="Cupcake">Cupcake</option>
+                <option value="Dino">Dino</option>
+                <option value="Dog">Dog</option>
+                <option value="Eclipse">Eclipse</option>
+                <option value="Elephant">Elephant</option>
+                <option value="Endo">Endo</option>
+                <option value="Food">Food</option>
+                <option value="Frog">Frog</option>
+                <option value="Fox">Fox</option>
+                <option value="Gator">Gator</option>
+                <option value="Goo">Goo</option>
+                <option value="Hippo">Hippo</option>
+                <option value="Humanoid">Humanoid</option>
+                <option value="Lemur">Lemur</option>
+                <option value="Mink">Mink</option>
+                <option value="Moon">Moon</option>
+                <option value="Mushroom">Mushroom</option>
+                <option value="N/A">N/A</option>
+                <option value="Owl">Owl</option>
+                <option value="Penguin">Penguin</option>
+                <option value="Pig">Pig</option>
+                <option value="Plant">Plant</option>
+                <option value="Pumpkin">Pumpkin</option>
+                <option value="Rabbit">Rabbit</option>
+                <option value="Snake">Snake</option>
+                <option value="Snowman">Snowman</option>
+                <option value="Spider">Spider</option>
+                <option value="Sun">Sun</option>
+                <option value="Tiger">Tiger</option>
+                <option value="Train">Train</option>
+                <option value="Trash">Trash</option>
+                <option value="Unit">Unit</option>
+                <option value="Unknown">Unknown</option>
+                <option value="Variable">Variable</option>
+                <option value="Wolf">Wolf</option>
+                <option value="???">???</option>
+            </select>
+            <select id="Design_Options">
+                <option value="Inclusive">Design: Inclusive</option>
+                <option value="Exact">Design: Exactly</option>
+                <option value="Exclusive">Design: Exclusive</option>
+            </select>
+            <select id="typeFilter">
+                <option value="">Type</option>
+                <option value="Abomination">Abomination</option>
+                <option value="Amalgam">Amalgam</option>
+                <option value="Android">Android</option>
+                <option value="Animatronic">Animatronic</option>
+                <option value="Costume">Costume</option>
+                <option value="Corpse">Corpse</option>
+                <option value="Cupcake">Cupcake</option>
+                <option value="Customization">Customization</option>
+                <option value="Cyborg">Cyborg</option>
+                <option value="Dispenser">Dispenser</option>
+                <option value="Door">Door</option>
+                <option value="Effigy">Effigy</option>
+                <option value="Floorsign">Floorsign</option>
+                <option value="Food">Food</option>
+                <option value="Game">Game</option>
+                <option value="Human">Human</option>
+                <option value="Illusion">Illusion</option>
+                <option value="Jerk">Jerk</option>
+                <option value="Kaiju">Kaiju</option>
+                <option value="Location">Location</option>
+                <option value="Plush">Plush</option>
+                <option value="Program">Program</option>
+                <option value="Puppet">Puppet</option>
+                <option value="Spirit">Spirit</option>
+                <option value="Springlock">Springlock</option>
+                <option value="Toon">Toon</option>
+                <option value="Variable">Variable</option>
+                <option value="Virus">Virus</option>
+                <option value="???">???</option>
+            </select>
+             <select id="Typing_Options">
+                <option value="Inclusive">Type: Inclusive</option>
+                <option value="Exact">Type: Exactly</option>
+                <option value="Exclusive">Type: Exclusive</option>
+            </select>
+            <select id="Origin">
+                <option value="">Origin</option>
+                <option value="FNAF 1">Five Nights at Freddy's 1</option>
+                <option value="FNAF 2">Five Nights at Freddy's 2</option>
+                <option value="FNAF 3">Five Nights at Freddy's 3</option>
+                <option value="FNAF 4">Five Nights at Freddy's 4</option>
+                <option value="FNAF World">FNAF World</option>
+                <option value="Silver Eyes">The Silver Eyes</option>
+                <option value="Sister Location">Sister Location</option>
+                <option value="Twisted Ones">The Twisted Ones</option>
+                <option value="FNAF 6 (Pizza Sim.)">Pizza Simulator</option>
+                <option value="Fourth Closet">The Fourth Closet</option>
+                <option value="Ultimate Custom Night">Ultimate Custom Night</option>
+                <option value="Help Wanted 1">Help Wanted</option>
+                <option value="FNAF AR">Special Delivery</option>
+                <option value="Freddy in Space">Freddy in Space 2-3</option>
+                <option value="Fazbear Frights">Fazbear Frights</option>
+                <option value="Fury's Rage">Security Breach: Fury's Rage</option>
+                <option value="Security Breach">FNAF Security Breach</option>
+                <option value="Tales from the Pizzaplex">Tales from the Pizzaplex</option>
+                <option value="Movie">Five Nights at Freddy's (The Movie)</option>
+                <option value="Help Wanted 2">Help Wanted 2</option>
+                <option value="Secret of the Mimic">Secret of the Mimic</option>
+                <option value="Freddy’s Bizarre Wonderland">Freddy’s Bizarre Wonderland</option>
+                <option value="The Retrograft Project">The Retrograft Project</option>
+                <option value="Forgotten Family">Forgotten Family</option>
+                <option value="Dark Thoughts with El Chip">Dark Thoughts with El Chip</option>
+                <option value="Other">Other</option>
+            </select>
+            <select id="credit">
+                <option value="">Artist's Name</option>
+                <option value="Scott Cawthon">Scott Cawthon</option>
+                <option value="Steel Wool">Steel Wool</option>
+                <option value="Illumix">Illumix</option>
+                <option value="Megacat Studios">Megacat Studios</option>
+                <option value="Blumhouse">Blumhouse</option>
+                <option value="SireSquawks">SireSquawks</option>
+                <option value="Dawko">Dawko</option>
+                <option value="Markiplier">Markiplier</option>
+                <option value="Nekomation">Nekomation</option>
+                <option value="Jenny Bach">Jenny Bach</option>
+                <option value="Diana Camero">Diana Camero</option>
+                <option value="Didi Esmeralds">Didi Esmeralds</option>
+                <option value="Andi Santagata">Andi Santagata</option>
+                <option value="Coryn MacPherson">Coryn MacPherson</option>
+                <option value="Anthony Morris JR">Anthony Morris JR</option>
+                <option value="E.C. Myers">E.C. Myers</option>
+                <option value="Yanntastic">Yanntastic</option>
+                <option value="Hexiedecimal">Hexiedecimal</option>
+                <option value="jjRobotnik">jjRobotnik</option>
+                <option value="Overmeme">Overmeme</option>
+                <option value="UltimateCyborg">UltimateCyborg</option>
+                <option value="Kirill Volynsky">Kirill Volynsky</option>
+                <option value="Rainbow3ntity">Rainbow3ntity</option>
+                <option value="Rainbow Entity">Rainbow Entity</option>
+                <option value="CMuffinArt">CMuffinArt</option>
+                <option value="Perix">Perix</option>
+                <option value="Pancakes">Pancakes</option>
+                <option value="Other">Other</option>
+            </select>
+            <select id="Sort">
+                <option value="ID">Set/Id</option>
+                <option value="Alphabetically">A -> Z</option>
+                <option value="Alphabetically Reversed">Z -> A</option>
+                <option value="Rarity">Rarity: Token -> Secret Rare</option>
+                <option value="Rarity Reversed">Rarity: Secret Rare -> Token</option>
+                <option value="Power">Power: Low -> High</option>
+                <option value="Power Reversed">Power: High -> Low</option>
+                <option value="JP">JP: Low -> High</option>
+                <option value="JP Reversed">JP: High -> Low</option>
+            </select>
+<button id="clearFilters">Clear</button>
+        </div></div>
+        <div class="top-pagination">
+            <span class="page-jump">
+                <button id="topFirst" title="First page">&#8249;&#8249;</button>
+                <button id="topPrev" title="Previous page">&#8592;</button>
+                <label>Page</label>
+                <input type="number" id="pageJump" min="1" value="1" title="Enter a page number and press Enter">
+                <label>of <span id="totalPagesTop">1</span></label>
+                <button id="topNext" title="Next page">&#8594;</button>
+                <button id="topLast" title="Last page">&#8250;&#8250;</button>
+            </span>
+            <span id="pageInfo"></span>
+        </div>
+        <div id="stats"></div>
+        <div class="grid" id="results"></div>
+<div id="pagination"></div>
+        <script src="cards.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
