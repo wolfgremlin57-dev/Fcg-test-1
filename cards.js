@@ -35,7 +35,7 @@
                 rarity: "☆",
                 design: "Rabbit",
                 type: "Animatronic",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkock8g-f1257577-74d0-4971-91e4-3a3014fb329d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGtvY2s4Zy1mMTI1NzU3Ny03NGQwLTQ5NzEtOTFlNC0zYTMwMTRmYjMyOWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lt1MhAQQvKhykD7Cy1kX9aq5cBaCgQCLwcRhotkXn-0",
+                image: "https://github.com/wolfgremlin57-dev/Fcg-test-1/blob/main/fcg%20img/bonnie.png",
                 Jp: "2",
                 power: "40",
                 Map: "Left_Hall",
