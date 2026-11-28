@@ -102,7 +102,8 @@
                 type: "Springlock/Spirit",
                 image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dko3o9i-82699c76-4cc5-4ff7-b10b-2d7f4f8c5941.png/v1/fit/w_828,h_1086/golden_freddy_v3_by_siresquawks_dko3o9i-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGtvM285aS04MjY5OWM3Ni00Y2M1LTRmZjctYjEwYi0yZDdmNGY4YzU5NDEucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.kmu2-QBVPYMeEGhjWRyhD0QZbCCf5GrroA_GxKCRinY",
                 Jp: "5",
-                power: "H100",
+                power: "H100",  
                 Map: "Omni",
                 effect: "<br><i>Aggressive (this card can attack the turn its played).</i><br>This card's JP can't be lowered by any effect. END OF YOUR TURN: Reactivate this card- If it didn't attack this turn- return it to your hand.",
             },
+]
